@@ -30,12 +30,7 @@ Used reads (.fastq.gz files) from 3 males patients ERR13464089, ERR13464090 and 
 
 `#setup work environment`
 
-`if (!requireNamespace("here", quietly = TRUE)) {`
-
-`&#x20; BiocManager::install("here")`
-
-`}`
-
+`if (!requireNamespace("here", quietly = TRUE)) { BiocManager::install("here") }`
 `library(here)`
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -52,17 +47,11 @@ The `if (!requireNamespace(”X”, quietly = True)) { BiocManager : : install (
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-\#install packages
+`#install packages`
 
-if (!requireNamespace("BiocManager", quietly = TRUE))
-
-&#x20; install.packages("BiocManager")
-
-if (!requireNamespace("dada2", quietly = TRUE)) {
-
-&#x20; BiocManager::install("dada2")
-
-}
+`if (!requireNamespace("BiocManager", quietly = TRUE))`
+`install.packages("BiocManager")`
+`if (!requireNamespace("dada2", quietly = TRUE)) { BiocManager::install("dada2") }`
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -82,17 +71,13 @@ https://bioconductor.org/packages/3.24/bioc/vignettes/dada2/inst/doc/dada2-intro
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-\#load required libraries
+`#load required libraries`
 
-rm(list=ls()) 
-
-library(dada2)
-
-library(ShortRead)
-
-library(Biostrings)
-
-library(tidyverse)
+`rm(list=ls())`
+`library(dada2)`
+`library(ShortRead)`
+`library(Biostrings)`
+`library(tidyverse)`
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -136,17 +121,13 @@ https://tidyverse.org/packages/
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-\#define paths, core variables and create directories
+`#define paths, core variables and create directories`
 
-my\_root <- "."
+`my\_root <- "."`
+`my\_plots <- here::here("results", "plots", "filtering\_and\_trimming")`
+`common\_files <- here::here("data")`
 
-my\_plots <- here::here("results", "plots", "filtering\_and\_trimming")
-
-common\_files <- here::here("data")
-
-
-
-dir.create(my\_plots, showWarnings = F, recursive = T)
+`dir.create(my\_plots, showWarnings = F, recursive = T)`
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -174,15 +155,12 @@ Create a directory “my\_plot” at the end of the my-plot path created before 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-\# define primer sequences
+`# define primer sequences`
 
-fwd.primer <- "CCTACGGGNGGCWGCAG"
-
-rev.primer <- "GACTACHVGGGTATCTAATCC"
-
-fwd.primer.rev <- as.character(reverseComplement(DNAStringSet(fwd.primer)))
-
-rev.primer.rev <- as.character(reverseComplement(DNAStringSet(rev.primer)))
+`fwd.primer <- "CCTACGGGNGGCWGCAG"`
+`rev.primer <- "GACTACHVGGGTATCTAATCC"`
+`fwd.primer.rev <- as.character(reverseComplement(DNAStringSet(fwd.primer)))`
+`rev.primer.rev <- as.character(reverseComplement(DNAStringSet(rev.primer)))`
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
