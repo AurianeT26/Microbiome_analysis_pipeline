@@ -28,7 +28,7 @@ Used reads (.fastq.gz files) from 3 males patients ERR13464089, ERR13464090 and 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-\#setup work environment
+`#setup work environment
 
 if (!requireNamespace("here", quietly = TRUE)) {
 
@@ -36,7 +36,7 @@ if (!requireNamespace("here", quietly = TRUE)) {
 
 }
 
-library(here)
+library(here)`
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -122,25 +122,16 @@ https://tidyverse.org/packages/
 
 
 
-| ggplot2 | create graphics |
-
-| --- | --- |
-
-| dplyr | data manipulation |
-
-| tidyr | tidy data |
-
-| readr | read rectangular data (csv, tsv, fwf) |
-
-| purrr | set of tools for working with fucntions and vectors  |
-
-| tibble | re-imagining data frame  |
-
-| stringr | set of functions to easily work with strings  |
-
-| forcats | tools to solve common pb with factors  |
-
-| lubridate | set of functions for working with date-times |
+|ggplot2|create graphics|
+|-|-|
+|dplyr|data manipulation|
+|tidyr|tidy data|
+|readr|read rectangular data (csv, tsv, fwf)|
+|purrr|set of tools for working with fucntions and vectors|
+|tibble|re-imagining data frame|
+|forcats|tools to solve common pb with factors|
+|lubridate|set of functions for working with date-times|
+|stringr|set of functions to easily work with strings|
 
 
 
@@ -218,11 +209,10 @@ Assign reverse complement forward and reverse primer sequence to variable of the
 
 
 
-| FASTQ read | Biological forward primer | Biological reverse primer |
+|FASTQ read|Biological forward primer|Biological reverse primer|
+|-|-|-|
+|R1|`fwd.primer`|`rev.primer.rev` (reverse complement)|
+|R2|`fwd.primer.rev` (reverse complement)|`rev.primer`|
 
-| --- | --- | --- |
 
-| R1 | `fwd.primer` | `rev.primer.rev` (reverse complement) |
-
-| R2 | `fwd.primer.rev` (reverse complement) | `rev.primer` |
 
