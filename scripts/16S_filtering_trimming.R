@@ -42,6 +42,7 @@ fastq_files <- list.files(
 if (length(fastq_files) == 0) {
   stop("No FASTQ files found in: ", common_files)
 }
+
 #recognize file names containing _R1_, _R2_, _1. or _2.
 file_info <- tibble(
   file = fastq_files,
