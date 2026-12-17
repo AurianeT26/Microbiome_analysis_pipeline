@@ -28,15 +28,15 @@ Used reads (.fastq.gz files) from 3 males patients ERR13464089, ERR13464090 and 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-`#setup work environment
+`#setup work environment`
 
-if (!requireNamespace("here", quietly = TRUE)) {
+`if (!requireNamespace("here", quietly = TRUE)) {`
 
-&#x20; BiocManager::install("here")
+`&#x20; BiocManager::install("here")`
 
-}
+`}`
 
-library(here)`
+`library(here)`
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -123,7 +123,6 @@ https://tidyverse.org/packages/
 
 
 |ggplot2|create graphics|
-|-|-|
 |dplyr|data manipulation|
 |tidyr|tidy data|
 |readr|read rectangular data (csv, tsv, fwf)|
