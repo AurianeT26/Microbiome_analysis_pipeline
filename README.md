@@ -22,7 +22,7 @@ a PDF file explaining the code in details is associated to each step of the proc
 
 |16S\_filtering\_trimming|https://app.notion.com/p/16S-filtering-and-trimming-3e9ab1b944108028bde5edf9dd9e51c0?source=copy\_link|
 |-|-|
-|||
+|16S\_denoising\_ASV\_chimeraRemoval|https://app.notion.com/p/16S-denoising-ASV-definition-and-chimera-removal-3e9ab1b9441080e79cc9f227ee49c9c1?source=copy\_link|
 |||
 
 

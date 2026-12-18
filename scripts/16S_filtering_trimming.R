@@ -58,16 +58,10 @@ file_info <- tibble(
         filename,
         regex("_R?2(?:_|\\.)", ignore_case = TRUE)
       ) ~ "R2",
-      TRUE ~ NA_character_
-    ),
+      TRUE ~ NA_character_),
   
-#Keeps everything before _R1, _R2, _1 or _2 as the sample ID
-sample = str_remove(
-  filename,
-  regex(
-    "_R?[12](?:_|\\.).*$",
-    ignore_case = TRUE
-  )
+    #Keeps everything before _R1, _R2, _1 or _2 as the sample ID
+    sample = str_remove(filename,regex("_R?[12](?:_|\\.).*$", ignore_case = TRUE)
 )
   )
 
