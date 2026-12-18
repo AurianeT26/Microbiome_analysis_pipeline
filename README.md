@@ -15,5 +15,15 @@ Personnal project developped using
 * R for Data Science (2e edition)
 
 
+
 a PDF file explaining the code in details is associated to each step of the process and available here:
+
+
+
+|16S\_filtering\_trimming|https://app.notion.com/p/16S-filtering-and-trimming-3e9ab1b944108028bde5edf9dd9e51c0?source=copy\_link|
+|-|-|
+|||
+|||
+
+
 
