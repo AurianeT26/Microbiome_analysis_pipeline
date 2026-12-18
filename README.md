@@ -16,7 +16,7 @@ Personnal project developped using
 
 
 
-a PDF file explaining the code in details is associated to each step of the process and available here:
+a notion file explaining the code in details is associated to each step of the process and available here:
 
 
 
